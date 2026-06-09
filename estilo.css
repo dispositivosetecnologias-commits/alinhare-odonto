@@ -3,3 +3,10 @@
     padding: 0px;
     box-sizing: border-box;
 }
+table {
+    padding: 5px;
+    border: 2px solid black;
+}
+table tr, th, td {
+    padding: 5px;
+}
