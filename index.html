@@ -4,18 +4,18 @@
             <meta charset="UTF-8">
             <meta name="viewport" content="width=width-device, initial-scale=1.0">
             <link rel="stylesheet" href="estilo.css">
-            <title> Projeto trainee</title>
+            <title> Vagas - Alinhare Odonto </title>
        </head>
        <body>
             <h1> Alinhare Odonto</h1>
             <ul>
                 <li class="principios"> Quem somos nós? </li>
-                <p>Com mais de 10 anos de história, a Alinhare Odonto une tecnologia, inovação e 
-                um time de profissionais de elite para transformar sorriso. Acreditamos que 
-                um cliente feliz começa com uma equipe valorizada. Por isso, investimos 
-                de verdade no bem-estar do nosso time e na evolução da sua carreira 
-                Quer fazer parte de um ambiente dinâmico, acolhedor e focado na 
-                excelência? Venha crescer com a gente! </p>
+                <p>Com mais de 10 anos de história atuando em São Paulo-SP, a Alinhare 
+                Odonto une tecnologia, inovação e um time de profissionais de elite para 
+                transformar sorriso. Acreditamos que um cliente feliz começa com uma equipe 
+                valorizada. Por isso, investimos de verdade no bem-estar do nosso time e 
+                na evolução da sua carreira Quer fazer parte de um ambiente dinâmico, 
+                acolhedor e focado na excelência? Venha crescer com a gente! </p>
                 <li class="principios"> Benefícios:
                   <ul>
                     <li>Vale-refeição</li>
@@ -30,38 +30,101 @@
              <table>
                 <thead>
                     <tr>
-                        <th scope="col">VAGAS</th> <th scope="col"> REQUISITOS </th> <th scope="col"> FAIXA SALARIAL</th>
+                        <th scope="col">VAGAS</th> 
+                        <th scope="col"> REQUISITOS </th> 
+                        <th scope="col"> FAIXA SALARIAL</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <th scope="row"> Auxiliar de serviços gerais </th> <td> Ensino Médio completo; Experiência em limpeza comercial; Noções de descarte de lixo hospitalar</td> <td> R$1.550,00</td>
+                        <th scope="row"> Auxiliar de Serviços Gerais </th> 
+                        <td> Ensino Médio completo; Experiência em limpeza comercial; Noções de descarte de lixo hospitalar</td> 
+                        <td> R$1.550,00</td>
                     </tr>
                     <tr>
-                        <th scope="row"> Recepconista</th> <td> Ensino Médio completo; Informática básica; Experiência em atendimento ao cliente</td> <td> R$1.810,00</td>
+                        <th scope="row"> Recepconista</th> 
+                        <td> Ensino Médio completo; Informática básica; Experiência em atendimento ao cliente</td> 
+                        <td> R$1.810,00</td>
                     </tr>
                     <tr>
-                        <th scope="row"> Auxiliar de saúde bucal </th> <td> Ensino Médio completo; Curso de Auxiliar de Saúde Bucal;  Registro no CRO ativo </td> <td> R$1.950,00</td>
+                        <th scope="row"> Auxiliar de Saúde Bucal </th> 
+                        <td> Ensino Médio completo; Curso de Auxiliar de Saúde Bucal;  Registro no CRO ativo </td> 
+                        <td> R$1.950,00</td>
                     </tr>
                     <tr>
-                        <th scope="row"> Técnico em saúde bucal </th> <td> Curso técnico em Saúde Bucal; Registro no CRO ativo</td> <td> R$2.250,00</td>
+                        <th scope="row"> Técnico em Saúde Bucal </th> 
+                        <td> Curso técnico em Saúde Bucal; Registro no CRO ativo</td> 
+                        <td> R$2.250,00</td>
                     </tr>
                     <tr>
-                        <th scope="row"> Técnico em prótese dentária </th> <td> Curso técnico em Prótese Dentária; Registro no CRO ativo</td> <td> R$2.430,00</td>
+                        <th scope="row"> Técnico em Prótese Dentária </th> 
+                        <td> Curso técnico em Prótese Dentária; Registro no CRO ativo</td> 
+                        <td> R$2.430,00</td>
                     </tr>
                     <tr>
-                         <th scope="row"> Técnico de TI </th> <td> Curso técnico em Informática ou Redes; Conhecimento em sistemas de prontuário; Suporte ao usuário</td> <td> R$2.800,00</td>
+                         <th scope="row"> Técnico de TI </th> 
+                         <td> Curso técnico em Informática ou Redes; Conhecimento em sistemas de prontuário; Suporte ao usuário</td> 
+                         <td> R$2.800,00</td>
                     </tr>
                     <tr>
-                        <th scope="row"> Gerente administrativo </th> <td> Graduação em Administração ou Processos Gerenciais; Experiência em gestão financeira; Domínio de Excel </td> <td> R$5.800,00</td>
+                        <th scope="row"> Gerente Administrativo </th> 
+                        <td> Graduação em Administração ou Processos Gerenciais; Experiência em gestão financeira; Domínio de Excel </td> 
+                        <td> R$5.800,00</td>
                     </tr>
                     <tr>
-                        <th scope="row"> Cirurgião-dentista especialista </th> <td> Graduação em Odontologia; Registro no CRO ativo; Experiência em gestão de saúde </td> <td> R$9.000,00</td>
+                        <th scope="row"> Cirurgião-dentista especialista </th> 
+                        <td> Graduação em Odontologia; Registro no CRO ativo; Experiência em gestão de saúde </td> 
+                        <td> R$9.000,00</td>
                     </tr>
 
                 </tbody>
             </table>     
-                   
+            <div>
+            <h2> Candidate-se!</h2>
+            <form action="armazem"  action="GET" enctype="multipart/form-data">
+                <fieldset>
+                    <legend> Dados pessoais </legend>
+                    <label for="nome">Nome:</label>
+                    <input type="text" name="nome" id="nome" required minlength="3"/>
+                    <label for="e-mail"> E-mail: </label>
+                    <input type="email" name="e-mail" id="e-mail" required/>
+                    <label for="telefone"> Telefone:  </label>
+                    <input type="tel" name="telefone" id="telefone" required/>
+                    <label for="datadenascimento"> Data de nascimento: </label>
+                    <input type="date" name="datadenascimento" id="datadenascimento" required min="2008-06-10"/>
+                    <label for="cidade"> Cidade (proximidades): </label>
+                    <select name="cidade" id="cidade" required>
+                        <option></option>
+                        <option>São Paulo-SP</option>
+                        <option>São Bernardo do Campo-SP</option>
+                        <option>Santo André-SP</option>
+                        <option>Cotia-SP</option>
+                        <option>Embu das Artes-SP</option>
+                    </select>
+                </fieldset>
+                <fieldset>
+                    <legend>Dados profissionais</legend>
+                    <label for="vaga"> Vaga de interesse: </label>
+                    <select name="vaga" id="vaga" required>
+                        <option></option>
+                        <option>Auxiliar de Serviços Gerais</option>
+                        <option>Recepcionista</option>
+                        <option>Auxiliar de Saúde Bucal</option>
+                        <option>Técnico em Saúde Bucal</option>
+                        <option>Técnico em Prótese Dentária</option>
+                        <option>Técnico de TI</option>
+                        <option>Gerente Administrativo</option>
+                        <option>Cirurgião-dentista especialista</option>
+                    </select>
+                    <label for="curriculo"> Currículo: </label>
+                    <input type="file" name="curriculo" id="curriculo" required accept="application/pdf"/>
+                    <label for="apresentacao"> Fale-nos sobre você! </label>
+                    <textarea name="apresentacao" id="apresentacao" maxlength="500"></textarea>
+                </fieldset>
+                <button>Enviar</button>
+            </form> 
+            </div>
+            
         </body>
 
 
