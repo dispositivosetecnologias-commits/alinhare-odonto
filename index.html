@@ -7,27 +7,44 @@
             <title> Vagas - Alinhare Odonto </title>
        </head>
        <body>
-            <h1> Alinhare Odonto</h1>
+        <div class="inicio">
+            <h1> Alinhare </br><span class="odonto">O D O N T O</span></h1>
+            <img class="logo" src="ChatGPT Image 15 de jun. de 2026, 15_15_59.png">
+            <a href="#principios"><h4>Quem somos</h4></a>
+            <a href="#beneficios"><h4>Benefícios</h4></a>
+            <a href="#vagas"><h4>Vagas</h4></a>
+            <a href="#candidatura"><h4>Candidatura</h4></a>
+        </div>
+        <div class="principal">
+        <div class="quemsomos1">
+                <h2>Quem somos nós?</h2>
+                <hr>
+                <div class="quemsomos3">
+                <div class="quemsomos2">
+                <p>Com mais de 10 anos de história atuando em São Paulo-SP, a Alinhare Odonto une tecnologia, inovação e um time de profissionais de elite para transformar sorriso. Acreditamos que um cliente feliz começa com uma equipe valorizada. Por isso, investimos de verdade no bem-estar do nosso time e na evolução da sua carreira Quer fazer parte de um ambiente dinâmico, acolhedor e focado na excelência? Venha crescer com a gente! </p>
+                </div>
+                <img src="Modelo De Design De Logotipo De Dente Dental PNG , Clipart De Dente, Logo, ícones Imagem PNG e Vetor Para Download Gratuito.jpeg">
+                </div>
+        </div>
+        <div class="quadrobeneficios">
+        <h2 class="principios" id="beneficios"> Benefícios:</h2>
+        <hr>
+        <div class="divisao">
             <ul>
-                <li class="principios"> Quem somos nós? </li>
-                <p>Com mais de 10 anos de história atuando em São Paulo-SP, a Alinhare 
-                Odonto une tecnologia, inovação e um time de profissionais de elite para 
-                transformar sorriso. Acreditamos que um cliente feliz começa com uma equipe 
-                valorizada. Por isso, investimos de verdade no bem-estar do nosso time e 
-                na evolução da sua carreira Quer fazer parte de um ambiente dinâmico, 
-                acolhedor e focado na excelência? Venha crescer com a gente! </p>
-                <li class="principios"> Benefícios:
-                  <ul>
-                    <li>Vale-refeição</li>
-                    <li>Vale-transporte</li>       
-                    <li>Bônus por metas da clínica</li>
-                    <li>Plano odontológico</li>
-                    <li>Plano de saúde médico</li>
-                    <li>Seguro de vida</li>
-                  </ul>
-                </li>
+                <li>✓Vale-refeição</li>
+                <li>✓Vale-transporte</li>       
+                <li>✓Bônus por metas da clínica</li>
             </ul>
-             <table>
+            <ul>
+                <li>✓Plano odontológico</li>
+                <li>✓Plano de saúde médico</li>
+                <li>✓Seguro de vida</li>
+            </ul>
+        </div>
+        </div>
+        <h2> Vagas disponíveis: </h2>
+        <hr>
+             <table id="vagas">
                 <thead>
                     <tr>
                         <th scope="col">VAGAS</th> 
@@ -79,22 +96,26 @@
 
                 </tbody>
             </table>     
-            <div>
+            <div class="formulariodecandidatura">
             <h2> Candidate-se!</h2>
-            <form action="armazem"  action="GET" enctype="multipart/form-data">
-                <fieldset>
+            <hr>
+            <form id="candidatura" action="armazem"  action="GET" enctype="multipart/form-data">
+                <div class="formularios">
+                <fieldset class="dadospessoais">
                     <legend> Dados pessoais </legend>
                     <label for="nome">Nome:</label>
-                    <input type="text" name="nome" id="nome" required minlength="3"/>
+                    <input type="text" name="nome" id="nome" required minlength="3" placeholder="Seu nome aqui"/>
                     <label for="e-mail"> E-mail: </label>
-                    <input type="email" name="e-mail" id="e-mail" required/>
+                    <input type="email" name="e-mail" id="e-mail" required placeholder="seuemail@gmail.com"/>
+                    <label for="senha">Senha de e-mail:</label>
+                    <input type="password" name="senha" id="senha" required minlength="8" placeholder="Digite sua senha"/>
                     <label for="telefone"> Telefone:  </label>
-                    <input type="tel" name="telefone" id="telefone" required/>
+                    <input type="tel" name="telefone" id="telefone" required placeholder="(55) 99999-9999"/>
                     <label for="datadenascimento"> Data de nascimento: </label>
-                    <input type="date" name="datadenascimento" id="datadenascimento" required min="2008-06-10"/>
+                    <input type="date" name="datadenascimento" id="datadenascimento" required min="1966-06-10" max="2008-06-10"/>
                     <label for="cidade"> Cidade (proximidades): </label>
                     <select name="cidade" id="cidade" required>
-                        <option></option>
+                        <option selected disabled>Selecione onde você mora</option>
                         <option>São Paulo-SP</option>
                         <option>São Bernardo do Campo-SP</option>
                         <option>Santo André-SP</option>
@@ -102,11 +123,11 @@
                         <option>Embu das Artes-SP</option>
                     </select>
                 </fieldset>
-                <fieldset>
+                <fieldset class="dadosprofissionais">
                     <legend>Dados profissionais</legend>
-                    <label for="vaga"> Vaga de interesse: </label>
+                    <label class="vaga" for="vaga"> Vaga de interesse: </label>
                     <select name="vaga" id="vaga" required>
-                        <option></option>
+                        <option selected disabled>Selecione uma vaga</option>
                         <option>Auxiliar de Serviços Gerais</option>
                         <option>Recepcionista</option>
                         <option>Auxiliar de Saúde Bucal</option>
@@ -116,15 +137,18 @@
                         <option>Gerente Administrativo</option>
                         <option>Cirurgião-dentista especialista</option>
                     </select>
-                    <label for="curriculo"> Currículo: </label>
-                    <input type="file" name="curriculo" id="curriculo" required accept="application/pdf"/>
+                    <div class="curriculo">
+                    <label class="curriculo" for="curriculo"> Currículo: </label>
+                    <input type="file" name="curriculo" id="curriculo" required accept=".pdf,.doc,.docx"/>
+                    </div>
                     <label for="apresentacao"> Fale-nos sobre você! </label>
-                    <textarea name="apresentacao" id="apresentacao" maxlength="500"></textarea>
+                    <textarea name="apresentacao" id="apresentacao" maxlength="500" placeholder="(Não obrigatório) Conte-nos sobre suas experiências, objetivos e como pode contribuir para a nossa empresa"></textarea>
                 </fieldset>
-                <button>Enviar</button>
+            </div>
+                <button>ENVIAR CANDIDATURA</button>
             </form> 
             </div>
-            
+        </div>
         </body>
 
 
