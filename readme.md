@@ -30,3 +30,7 @@ Praticar os conceitos estudados até o momento em HTML e CSS através do desenvo
 ## Observações
 
 Este foi meu primeiro projeto utilizando Git e GitHub para versionamento e publicação de código.
+
+O foco principal foi consolidar os conhecimentos estudados até o momento, especialmente estruturação de páginas, formulários, tabelas, organização de layout e estilização com CSS.
+
+Alguns tópicos mais avançados, como responsividade e semântica HTML aprofundada, ainda fazem parte do meu processo de aprendizado e serão incorporados em projetos futuros conforme meus estudos avançarem.
