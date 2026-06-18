@@ -2,13 +2,13 @@
     <html lang="pt-br">
         <head>
             <meta charset="UTF-8">
-            <meta name="viewport" content="width=width-device, initial-scale=1.0">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
             <link rel="stylesheet" href="estilo.css">
             <title> Vagas - Alinhare Odonto </title>
        </head>
        <body>
         <div class="inicio">
-            <h1> Alinhare </br><span class="odonto">O D O N T O</span></h1>
+            <h1> Alinhare <br><span class="odonto">O D O N T O</span></h1>
             <img class="logo" src="logo.png">
             <a href="#principios"><h4>Quem somos</h4></a>
             <a href="#beneficios"><h4>Benefícios</h4></a>
@@ -59,7 +59,7 @@
                         <td> R$1.550,00</td>
                     </tr>
                     <tr>
-                        <th scope="row"> Recepconista</th> 
+                        <th scope="row"> Recepcionista</th> 
                         <td> Ensino Médio completo; Informática básica; Experiência em atendimento ao cliente</td> 
                         <td> R$1.810,00</td>
                     </tr>
@@ -99,7 +99,7 @@
             <div class="formulariodecandidatura">
             <h2> Candidate-se!</h2>
             <hr>
-            <form id="candidatura" action="armazem"  action="GET" enctype="multipart/form-data">
+            <form id="candidatura" action="armazem"  method="GET" enctype="multipart/form-data">
                 <div class="formularios">
                 <fieldset class="dadospessoais">
                     <legend> Dados pessoais </legend>
@@ -107,8 +107,6 @@
                     <input type="text" name="nome" id="nome" required minlength="3" placeholder="Seu nome aqui"/>
                     <label for="e-mail"> E-mail: </label>
                     <input type="email" name="e-mail" id="e-mail" required placeholder="seuemail@gmail.com"/>
-                    <label for="senha">Senha de e-mail:</label>
-                    <input type="password" name="senha" id="senha" required minlength="8" placeholder="Digite sua senha"/>
                     <label for="telefone"> Telefone:  </label>
                     <input type="tel" name="telefone" id="telefone" required placeholder="(55) 99999-9999"/>
                     <label for="datadenascimento"> Data de nascimento: </label>
@@ -150,32 +148,4 @@
             </div>
         </div>
         </body>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
     </html>
